@@ -1,0 +1,12 @@
+start cmd:--npm start
+build: npm run dist
+
+
+npm run dist -- --win
+npm run dist -- --Linux
+npm run dist -- --mac
+
+backendlocal.jar file --in backend folder
+jre-- in jre folder(jre is low size so use and jdk is heavy)
+
+grnrrate jre   cmd: there in this folder please check
